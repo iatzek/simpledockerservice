@@ -1,3 +1,5 @@
+🇬🇧 English | 🇵🇱 [Polski](README.pl.md)
+
 # SimpleDockerService
 
 > **Simple Python REST service for storing and retrieving messages**
@@ -142,3 +144,9 @@ python src\service.py
 docker build . -t simpledockerservice:latest
 ```
 
+---
+
+## Notes
+
+* `POST /list/` accepts raw request body (not JSON)
+* `GET /list/{id}` returns raw message content
