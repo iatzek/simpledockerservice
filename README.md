@@ -12,7 +12,7 @@
 
 ## Base URL
 
-http://localhost:10102/
+http://localhost:10101/
 
 ---
 
@@ -20,13 +20,13 @@ http://localhost:10102/
 
 ```bash
 # Add a new message
-curl -X POST http://localhost:10102/list/ --data "Hello World"
+curl -X POST http://localhost:10101/list/ --data "Hello World"
 
 # Response
 {"id": 1}
 
 # Get message
-curl http://localhost:10102/list/1
+curl http://localhost:10101/list/1
 ```
 
 ---
@@ -40,7 +40,7 @@ List all message IDs.
 **Example:**
 
 ```bash
-curl http://localhost:10102/list/
+curl http://localhost:10101/list/
 ```
 
 **Response:**
@@ -61,7 +61,7 @@ Raw text (plain text or binary data)
 **Example:**
 
 ```bash
-curl -X POST http://localhost:10102/list/ -d "Message!"
+curl -X POST http://localhost:10101/list/ -d "Message!"
 ```
 
 **Response:**
@@ -79,7 +79,7 @@ Retrieve a message.
 **Example:**
 
 ```bash
-curl http://localhost:10102/list/10
+curl http://localhost:10101/list/10
 ```
 
 **Response:**
@@ -107,7 +107,7 @@ Delete a message.
 ## Run from Container
 
 ```bash
-docker run --rm -p 10102:10102 -v localdata:/data ghcr.io/iatzek/simpledockerservice:latest
+docker run --rm -p 10101:10101 -v localdata:/data ghcr.io/iatzek/simpledockerservice:latest
 ```
 
 ---

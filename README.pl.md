@@ -12,7 +12,7 @@
 
 ## Adres usługi
 
-http://localhost:10102/
+http://localhost:10101/
 
 ---
 
@@ -20,13 +20,13 @@ http://localhost:10102/
 
 ```bash
 # Dodanie wiadomości
-curl -X POST http://localhost:10102/list/ --data "Hello World"
+curl -X POST http://localhost:10101/list/ --data "Hello World"
 
 # Odpowiedź
 {"id": 1}
 
 # Pobranie wiadomości
-curl http://localhost:10102/list/1
+curl http://localhost:10101/list/1
 ```
 
 ---
@@ -40,7 +40,7 @@ Zwraca listę identyfikatorów wiadomości.
 **Przykład:**
 
 ```bash
-curl http://localhost:10102/list/
+curl http://localhost:10101/list/
 ```
 
 **Odpowiedź:**
@@ -61,7 +61,7 @@ Surowe dane (tekst lub dane binarne)
 **Przykład:**
 
 ```bash
-curl -X POST http://localhost:10102/list/ -d "Wiadomość!"
+curl -X POST http://localhost:10101/list/ -d "Wiadomość!"
 ```
 
 **Odpowiedź:**
@@ -79,7 +79,7 @@ Pobiera wiadomość o podanym ID.
 **Przykład:**
 
 ```bash
-curl http://localhost:10102/list/10
+curl http://localhost:10101/list/10
 ```
 
 **Odpowiedź:**
@@ -107,7 +107,7 @@ Usuwa wiadomość.
 ## Uruchomienie w kontenerze
 
 ```bash
-docker run --rm -p 10102:10102 -v localdata:/data ghcr.io/iatzek/simpledockerservice:latest
+docker run --rm -p 10101:10101 -v localdata:/data ghcr.io/iatzek/simpledockerservice:latest
 ```
 
 ---
